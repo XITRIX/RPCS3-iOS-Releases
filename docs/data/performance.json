@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T15:21:35+00:00",
+  "generatedAt": "2027-01-01T15:52:08+00:00",
   "period": {
     "start": "2015-08-14",
     "end": "today",
@@ -140,8 +140,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 1743.1242199999997,
-          "frameEquivalents": 72614.85609999999
+          "seconds": 1743.12422,
+          "frameEquivalents": 72614.8561
         },
         "serious": {
           "seconds": 780.0,
@@ -309,7 +309,7 @@
         },
         "nominal": {
           "seconds": 457.79996900000003,
-          "frameEquivalents": 16970.705728999998
+          "frameEquivalents": 16970.705729
         },
         "serious": {
           "seconds": 1172.133057,
@@ -465,7 +465,7 @@
       "thermal": {
         "nominal": {
           "seconds": 4949.443669,
-          "frameEquivalents": 146476.99950099998
+          "frameEquivalents": 146476.999501
         }
       }
     },
@@ -797,14 +797,14 @@
       "thermal": {
         "fair": {
           "seconds": 2237.650025,
-          "frameEquivalents": 61900.00639499999
+          "frameEquivalents": 61900.006395
         },
         "nominal": {
           "seconds": 857.3484109999999,
-          "frameEquivalents": 27404.002540999998
+          "frameEquivalents": 27404.002541
         },
         "serious": {
-          "seconds": 3083.009828,
+          "seconds": 3083.0098279999997,
           "frameEquivalents": 94670.92401
         }
       }
@@ -817,11 +817,11 @@
       "thermal": {
         "nominal": {
           "seconds": 5274.258432,
-          "frameEquivalents": 146641.006039
+          "frameEquivalents": 146641.00603899997
         },
         "serious": {
           "seconds": 54571.717641,
-          "frameEquivalents": 1523825.5839059998
+          "frameEquivalents": 1523825.583906
         }
       }
     },
@@ -1002,6 +1002,22 @@
         "serious": {
           "seconds": 467.866767,
           "frameEquivalents": 13413.990098
+        }
+      }
+    },
+    {
+      "device": "iPad16,10",
+      "game": "ASURA'S WRATH",
+      "titleId": "BLUS30721",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 5467.561566,
+          "frameEquivalents": 183000.093687
+        },
+        "nominal": {
+          "seconds": 60.0,
+          "frameEquivalents": 1941.427698
         }
       }
     },
@@ -1204,8 +1220,8 @@
           "frameEquivalents": 21348.992469
         },
         "nominal": {
-          "seconds": 659.246791,
-          "frameEquivalents": 30811.001662000002
+          "seconds": 802.2005389999999,
+          "frameEquivalents": 36985.005011
         },
         "serious": {
           "seconds": 978.833113,
@@ -1276,12 +1292,12 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 5891.432313000001,
+          "seconds": 5891.432313,
           "frameEquivalents": 171829.486217
         },
         "serious": {
-          "seconds": 27038.439142000003,
-          "frameEquivalents": 758710.3679349999
+          "seconds": 29710.467921999996,
+          "frameEquivalents": 827017.5621299999
         }
       }
     },
@@ -1381,11 +1397,11 @@
       "thermal": {
         "nominal": {
           "seconds": 4415.924597,
-          "frameEquivalents": 125004.257423
+          "frameEquivalents": 125004.25742299999
         },
         "serious": {
-          "seconds": 44957.68655699999,
-          "frameEquivalents": 1244140.495439
+          "seconds": 45394.763082,
+          "frameEquivalents": 1254411.612003
         }
       }
     },
@@ -1544,8 +1560,8 @@
           "frameEquivalents": 12381.446457
         },
         "nominal": {
-          "seconds": 331.9067,
-          "frameEquivalents": 10636.008225000001
+          "seconds": 499.722755,
+          "frameEquivalents": 14440.008361000002
         }
       }
     },
@@ -1576,12 +1592,12 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 2916.3996290000005,
-          "frameEquivalents": 79946.141986
+          "seconds": 3014.7946110000003,
+          "frameEquivalents": 81301.14241700001
         },
         "serious": {
-          "seconds": 1968.679896,
-          "frameEquivalents": 54711.937289
+          "seconds": 1982.194833,
+          "frameEquivalents": 54914.937253000004
         }
       }
     },
@@ -1620,12 +1636,12 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 16204.599217,
-          "frameEquivalents": 392311.789565
+          "seconds": 16204.599217000003,
+          "frameEquivalents": 392311.7895649999
         },
         "serious": {
-          "seconds": 38257.342913,
-          "frameEquivalents": 770182.776181
+          "seconds": 47554.48172200001,
+          "frameEquivalents": 1016514.925876
         }
       }
     },
@@ -1798,6 +1814,22 @@
         "nominal": {
           "seconds": 14233.98877,
           "frameEquivalents": 328647.919899
+        }
+      }
+    },
+    {
+      "device": "iPad17,1",
+      "game": "BATTLEFIELD: Bad Company™",
+      "titleId": "BLES00259",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 78.538697,
+          "frameEquivalents": 1671.004193
+        },
+        "nominal": {
+          "seconds": 150.187231,
+          "frameEquivalents": 2185.54425
         }
       }
     },
@@ -2144,7 +2176,7 @@
           "frameEquivalents": 25432.711078000004
         },
         "nominal": {
-          "seconds": 1610.242049,
+          "seconds": 1610.2420490000002,
           "frameEquivalents": 49638.209451
         },
         "serious": {
@@ -2740,8 +2772,8 @@
           "frameEquivalents": 5614.815891
         },
         "nominal": {
-          "seconds": 78.795561,
-          "frameEquivalents": 1979.7627929999999
+          "seconds": 78.79556099999999,
+          "frameEquivalents": 1979.762793
         }
       }
     },
@@ -3520,7 +3552,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 9170.493790999999,
+          "seconds": 9170.493791,
           "frameEquivalents": 254200.41322
         },
         "serious": {
@@ -3860,11 +3892,11 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1621.286635,
-          "frameEquivalents": 56098.530147000005
+          "seconds": 1621.2866350000002,
+          "frameEquivalents": 56098.530147
         },
         "nominal": {
-          "seconds": 1123.2686520000002,
+          "seconds": 1123.268652,
           "frameEquivalents": 44925.185056999995
         },
         "serious": {
@@ -4072,8 +4104,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 19654.143169000003,
-          "frameEquivalents": 894309.9314519999
+          "seconds": 19654.143169,
+          "frameEquivalents": 894309.931452
         }
       }
     },
@@ -4640,8 +4672,8 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1370.6570299999998,
-          "frameEquivalents": 30172.883547
+          "seconds": 1370.65703,
+          "frameEquivalents": 30172.883547000005
         },
         "nominal": {
           "seconds": 776.9486959999999,
@@ -4913,7 +4945,7 @@
       "thermal": {
         "fair": {
           "seconds": 1332.9983750000001,
-          "frameEquivalents": 20328.59142
+          "frameEquivalents": 20328.591419999997
         },
         "nominal": {
           "seconds": 603.889003,
@@ -5004,16 +5036,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 502.598147,
+          "seconds": 502.59814700000004,
           "frameEquivalents": 29941.370670999997
         },
         "nominal": {
-          "seconds": 718.8939789999998,
-          "frameEquivalents": 42869.704494
+          "seconds": 718.893979,
+          "frameEquivalents": 42869.704494000005
         },
         "serious": {
           "seconds": 467.36092700000006,
-          "frameEquivalents": 27958.999998
+          "frameEquivalents": 27958.999998000003
         }
       }
     },
@@ -5108,7 +5140,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1314.544832,
+          "seconds": 1314.5448319999998,
           "frameEquivalents": 42172.247494999996
         },
         "nominal": {
@@ -5116,8 +5148,8 @@
           "frameEquivalents": 33396.432763
         },
         "serious": {
-          "seconds": 6708.184682,
-          "frameEquivalents": 204917.15649900003
+          "seconds": 6708.184682000001,
+          "frameEquivalents": 204917.156499
         }
       }
     },
@@ -5674,6 +5706,38 @@
       }
     },
     {
+      "device": "iPhone17,2",
+      "game": "Dead Island",
+      "titleId": "BLES00749",
+      "mode": "interpreter",
+      "thermal": {
+        "fair": {
+          "seconds": 20.205092,
+          "frameEquivalents": 698.22004
+        },
+        "serious": {
+          "seconds": 896.633263,
+          "frameEquivalents": 27492.131018
+        }
+      }
+    },
+    {
+      "device": "iPhone17,2",
+      "game": "Dead Island",
+      "titleId": "BLES00749",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 59.726133,
+          "frameEquivalents": 1811.735032
+        },
+        "serious": {
+          "seconds": 327.220264,
+          "frameEquivalents": 8540.596089
+        }
+      }
+    },
+    {
       "device": "iPhone18,2",
       "game": "Dead Island",
       "titleId": "BLES00749",
@@ -5965,11 +6029,11 @@
       "thermal": {
         "nominal": {
           "seconds": 12010.648611,
-          "frameEquivalents": 355028.099258
+          "frameEquivalents": 355028.09925800003
         },
         "serious": {
           "seconds": 10179.863274,
-          "frameEquivalents": 306546.552152
+          "frameEquivalents": 306546.55215199996
         }
       }
     },
@@ -6013,14 +6077,14 @@
       "thermal": {
         "fair": {
           "seconds": 6491.566922,
-          "frameEquivalents": 188263.55818000002
+          "frameEquivalents": 188263.55818
         },
         "nominal": {
           "seconds": 47.517324,
           "frameEquivalents": 1513.001129
         },
         "serious": {
-          "seconds": 4885.402737,
+          "seconds": 4885.402736999999,
           "frameEquivalents": 133504.88673600001
         }
       }
@@ -6125,7 +6189,7 @@
         },
         "nominal": {
           "seconds": 1493.605404,
-          "frameEquivalents": 85980.01095699999
+          "frameEquivalents": 85980.010957
         },
         "serious": {
           "seconds": 426.409807,
@@ -6257,7 +6321,7 @@
         },
         "serious": {
           "seconds": 3289.130201,
-          "frameEquivalents": 95565.70928499999
+          "frameEquivalents": 95565.709285
         }
       }
     },
@@ -6269,7 +6333,7 @@
       "thermal": {
         "fair": {
           "seconds": 545.780694,
-          "frameEquivalents": 14484.348106000001
+          "frameEquivalents": 14484.348106
         },
         "nominal": {
           "seconds": 1301.006734,
@@ -6361,7 +6425,7 @@
       "thermal": {
         "fair": {
           "seconds": 496.943179,
-          "frameEquivalents": 14072.358779
+          "frameEquivalents": 14072.358779000002
         },
         "nominal": {
           "seconds": 1618.4086479999999,
@@ -6416,7 +6480,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1876.411387,
+          "seconds": 1876.4113869999996,
           "frameEquivalents": 74194.724261
         },
         "nominal": {
@@ -6424,7 +6488,7 @@
           "frameEquivalents": 28823.701341
         },
         "serious": {
-          "seconds": 1940.956947,
+          "seconds": 1940.9569470000001,
           "frameEquivalents": 71557.040689
         }
       }
@@ -6448,7 +6512,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 113109.81186199999,
+          "seconds": 113109.811862,
           "frameEquivalents": 3403729.3676540004
         },
         "serious": {
@@ -6500,7 +6564,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 15712.183468,
+          "seconds": 15712.183467999997,
           "frameEquivalents": 868980.223758
         }
       }
@@ -6561,7 +6625,7 @@
         },
         "nominal": {
           "seconds": 370.099375,
-          "frameEquivalents": 11103.831055
+          "frameEquivalents": 11103.831054999999
         },
         "serious": {
           "seconds": 523.029858,
@@ -6752,12 +6816,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 876.002547,
-          "frameEquivalents": 35003.548302
+          "seconds": 876.0025469999999,
+          "frameEquivalents": 35003.548301999996
         },
         "nominal": {
-          "seconds": 546.35661,
-          "frameEquivalents": 17832.527107
+          "seconds": 546.3566099999999,
+          "frameEquivalents": 17832.527106999998
         },
         "serious": {
           "seconds": 2576.100821,
@@ -6848,16 +6912,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 14022.761668999998,
-          "frameEquivalents": 257411.906409
+          "seconds": 14022.761669,
+          "frameEquivalents": 257411.90640900002
         },
         "nominal": {
           "seconds": 1267.260256,
           "frameEquivalents": 22481.570056
         },
         "serious": {
-          "seconds": 4451.26696,
-          "frameEquivalents": 72702.07754999999
+          "seconds": 4451.266960000001,
+          "frameEquivalents": 72702.07755
         }
       }
     },
@@ -6920,16 +6984,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 40110.836738,
-          "frameEquivalents": 607663.8623040001
+          "seconds": 40110.83673799999,
+          "frameEquivalents": 607663.862304
         },
         "nominal": {
-          "seconds": 3814.5105089999993,
+          "seconds": 3814.510509,
           "frameEquivalents": 66114.61170400001
         },
         "serious": {
           "seconds": 38377.714823,
-          "frameEquivalents": 472628.853625
+          "frameEquivalents": 472628.85362499993
         }
       }
     },
@@ -6956,15 +7020,15 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 3935.318449999999,
-          "frameEquivalents": 62532.858895000005
+          "seconds": 3935.3184499999993,
+          "frameEquivalents": 62532.858895
         },
         "nominal": {
           "seconds": 247.36805800000002,
-          "frameEquivalents": 6270.663113
+          "frameEquivalents": 6270.6631130000005
         },
         "serious": {
-          "seconds": 3995.4148499999997,
+          "seconds": 3995.41485,
           "frameEquivalents": 49968.69841099999
         }
       }
@@ -7097,11 +7161,11 @@
         },
         "nominal": {
           "seconds": 9122.237693,
-          "frameEquivalents": 218126.21762799998
+          "frameEquivalents": 218126.21762799995
         },
         "serious": {
-          "seconds": 10398.604822000001,
-          "frameEquivalents": 285138.20245800004
+          "seconds": 10398.604822,
+          "frameEquivalents": 285138.202458
         }
       }
     },
@@ -7420,16 +7484,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 577.543876,
-          "frameEquivalents": 16871.696065
+          "seconds": 1498.757732,
+          "frameEquivalents": 44406.388549
         },
         "nominal": {
-          "seconds": 825.927382,
-          "frameEquivalents": 22281.043958
+          "seconds": 3059.991943,
+          "frameEquivalents": 90508.644759
         },
         "serious": {
-          "seconds": 573.403563,
-          "frameEquivalents": 17188.533335
+          "seconds": 2584.571624,
+          "frameEquivalents": 76830.5318
         }
       }
     },
@@ -7457,11 +7521,11 @@
       "thermal": {
         "fair": {
           "seconds": 551.234992,
-          "frameEquivalents": 8094.985876999999
+          "frameEquivalents": 8094.985877
         },
         "nominal": {
-          "seconds": 404.774963,
-          "frameEquivalents": 5961.979424
+          "seconds": 404.77496299999996,
+          "frameEquivalents": 5961.979424000001
         },
         "serious": {
           "seconds": 1091.884398,
@@ -7733,7 +7797,7 @@
       "thermal": {
         "fair": {
           "seconds": 2243.41083,
-          "frameEquivalents": 115172.642161
+          "frameEquivalents": 115172.64216100001
         },
         "nominal": {
           "seconds": 1905.3239079999998,
@@ -8756,12 +8820,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 426.322931,
-          "frameEquivalents": 13543.998484
+          "seconds": 426.3229309999999,
+          "frameEquivalents": 13543.998483999998
         },
         "nominal": {
-          "seconds": 656.110383,
-          "frameEquivalents": 20609.002930000002
+          "seconds": 656.1103830000001,
+          "frameEquivalents": 20609.002929999995
         },
         "serious": {
           "seconds": 354.683628,
@@ -9109,11 +9173,11 @@
       "thermal": {
         "fair": {
           "seconds": 364.821403,
-          "frameEquivalents": 12226.663800999999
+          "frameEquivalents": 12226.663801
         },
         "nominal": {
           "seconds": 715.700472,
-          "frameEquivalents": 29585.483597
+          "frameEquivalents": 29585.483597000002
         },
         "serious": {
           "seconds": 161.280207,
@@ -9265,7 +9329,7 @@
       "thermal": {
         "nominal": {
           "seconds": 13455.502644,
-          "frameEquivalents": 637889.1125910002
+          "frameEquivalents": 637889.112591
         },
         "serious": {
           "seconds": 490.410882,
@@ -9992,7 +10056,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 3940.234331,
+          "seconds": 3940.2343309999997,
           "frameEquivalents": 201604.775157
         },
         "serious": {
@@ -10025,7 +10089,7 @@
       "thermal": {
         "nominal": {
           "seconds": 1474.7569780000001,
-          "frameEquivalents": 70124.56117599999
+          "frameEquivalents": 70124.561176
         },
         "serious": {
           "seconds": 421.459061,
@@ -10204,8 +10268,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 18733.491222,
-          "frameEquivalents": 1117502.158145
+          "seconds": 19278.022347,
+          "frameEquivalents": 1151173.15789
         }
       }
     },
@@ -10274,6 +10338,22 @@
         "nominal": {
           "seconds": 524.5753090000001,
           "frameEquivalents": 12203.994848999999
+        }
+      }
+    },
+    {
+      "device": "iPad17,2",
+      "game": "FIGHT NIGHT CHAMPION",
+      "titleId": "BLES01039",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 1154.563685,
+          "frameEquivalents": 33468.649022
+        },
+        "nominal": {
+          "seconds": 5628.321162,
+          "frameEquivalents": 172927.257679
         }
       }
     },
@@ -10410,6 +10490,22 @@
         "serious": {
           "seconds": 1049.056104,
           "frameEquivalents": 12691.168387
+        }
+      }
+    },
+    {
+      "device": "iPhone15,3",
+      "game": "FIGHT NIGHT CHAMPION",
+      "titleId": "BLES01039",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 152.278235,
+          "frameEquivalents": 1559.0831509999998
+        },
+        "nominal": {
+          "seconds": 35.991475,
+          "frameEquivalents": 484.359803
         }
       }
     },
@@ -10736,8 +10832,8 @@
           "frameEquivalents": 12867.999512
         },
         "nominal": {
-          "seconds": 12369.696259,
-          "frameEquivalents": 381101.11809
+          "seconds": 12369.696258999998,
+          "frameEquivalents": 381101.11808999995
         }
       }
     },
@@ -11240,8 +11336,8 @@
           "frameEquivalents": 528446.733884
         },
         "nominal": {
-          "seconds": 47670.366072,
-          "frameEquivalents": 2419447.996215
+          "seconds": 47670.366072000004,
+          "frameEquivalents": 2419447.9962150003
         }
       }
     },
@@ -11344,12 +11440,12 @@
           "frameEquivalents": 16617.002707
         },
         "nominal": {
-          "seconds": 33645.839701,
-          "frameEquivalents": 1948553.368342
+          "seconds": 46934.242398,
+          "frameEquivalents": 2699755.407133
         },
         "serious": {
-          "seconds": 157.857371,
-          "frameEquivalents": 6397.999382
+          "seconds": 186.236083,
+          "frameEquivalents": 8095.00757
         }
       }
     },
@@ -11448,7 +11544,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 19051.676632,
+          "seconds": 19051.676632000002,
           "frameEquivalents": 427147.37818500004
         },
         "serious": {
@@ -11480,8 +11576,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 57913.22486800001,
-          "frameEquivalents": 1687002.0219560002
+          "seconds": 57913.224868,
+          "frameEquivalents": 1687002.021956
         }
       }
     },
@@ -11732,8 +11828,8 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 15953.203873,
-          "frameEquivalents": 430544.42081100005
+          "seconds": 15953.203872999999,
+          "frameEquivalents": 430544.420811
         },
         "nominal": {
           "seconds": 14863.355787,
@@ -11785,7 +11881,7 @@
       "thermal": {
         "fair": {
           "seconds": 1315.158903,
-          "frameEquivalents": 42202.080772
+          "frameEquivalents": 42202.08077200001
         },
         "nominal": {
           "seconds": 739.3415779999999,
@@ -11896,7 +11992,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1621.407727,
+          "seconds": 1621.4077270000002,
           "frameEquivalents": 66108.732931
         },
         "nominal": {
@@ -12020,8 +12116,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 2458.1255690000003,
-          "frameEquivalents": 75268.09832500001
+          "seconds": 2458.125569,
+          "frameEquivalents": 75268.098325
         }
       }
     },
@@ -12788,7 +12884,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 586.8228760000001,
+          "seconds": 586.822876,
           "frameEquivalents": 10162.735325
         },
         "nominal": {
@@ -12818,6 +12914,22 @@
         "serious": {
           "seconds": 138.045506,
           "frameEquivalents": 2579.742069
+        }
+      }
+    },
+    {
+      "device": "iPhone15,4",
+      "game": "Grand Theft Auto IV",
+      "titleId": "NPEB00882",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 153.771554,
+          "frameEquivalents": 900.663918
+        },
+        "nominal": {
+          "seconds": 74.737317,
+          "frameEquivalents": 1108.00087
         }
       }
     },
@@ -12992,8 +13104,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 2557.671817,
-          "frameEquivalents": 48333.709024
+          "seconds": 2933.499675,
+          "frameEquivalents": 53390.652668
         }
       }
     },
@@ -13188,8 +13300,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 1548.8482449999997,
-          "frameEquivalents": 30099.011940999997
+          "seconds": 1548.8482450000001,
+          "frameEquivalents": 30099.011941
         },
         "serious": {
           "seconds": 231.323944,
@@ -13217,7 +13329,7 @@
       "thermal": {
         "nominal": {
           "seconds": 1486.4459610000001,
-          "frameEquivalents": 39260.012793
+          "frameEquivalents": 39260.012792999994
         },
         "serious": {
           "seconds": 4329.687072000001,
@@ -13536,7 +13648,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 482.23631,
+          "seconds": 482.23630999999995,
           "frameEquivalents": 6098.5728770000005
         },
         "nominal": {
@@ -13602,6 +13714,26 @@
         "serious": {
           "seconds": 837.187735,
           "frameEquivalents": 9013.941936
+        }
+      }
+    },
+    {
+      "device": "iPhone14,7",
+      "game": "Grand Theft Auto V",
+      "titleId": "BLES01807",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 120.0,
+          "frameEquivalents": 415.455067
+        },
+        "nominal": {
+          "seconds": 18.773484,
+          "frameEquivalents": 44.866813
+        },
+        "serious": {
+          "seconds": 60.0,
+          "frameEquivalents": 544.990668
         }
       }
     },
@@ -13820,7 +13952,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1658.2328420000001,
+          "seconds": 1658.232842,
           "frameEquivalents": 21810.264003
         },
         "nominal": {
@@ -13940,12 +14072,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 7085.524719,
-          "frameEquivalents": 124858.44387199999
+          "seconds": 7085.524718999999,
+          "frameEquivalents": 124858.443872
         },
         "nominal": {
           "seconds": 3095.640113,
-          "frameEquivalents": 87452.657985
+          "frameEquivalents": 87452.65798499998
         },
         "serious": {
           "seconds": 8322.748018,
@@ -13981,7 +14113,7 @@
       "thermal": {
         "fair": {
           "seconds": 9505.378549,
-          "frameEquivalents": 163939.631308
+          "frameEquivalents": 163939.63130799998
         },
         "nominal": {
           "seconds": 13163.593912999999,
@@ -14310,6 +14442,46 @@
       }
     },
     {
+      "device": "iPhone17,2",
+      "game": "Grand Theft Auto: Episodes from Liberty City",
+      "titleId": "BLUS30524",
+      "mode": "interpreter",
+      "thermal": {
+        "fair": {
+          "seconds": 79.688695,
+          "frameEquivalents": 1627.000591
+        },
+        "nominal": {
+          "seconds": 19.209512,
+          "frameEquivalents": 276.999862
+        },
+        "serious": {
+          "seconds": 99.758401,
+          "frameEquivalents": 834.000408
+        }
+      }
+    },
+    {
+      "device": "iPhone17,2",
+      "game": "Grand Theft Auto: Episodes from Liberty City",
+      "titleId": "BLUS30524",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 268.507236,
+          "frameEquivalents": 3699.328851
+        },
+        "nominal": {
+          "seconds": 27.356114,
+          "frameEquivalents": 690.000033
+        },
+        "serious": {
+          "seconds": 542.803918,
+          "frameEquivalents": 7690.718349
+        }
+      }
+    },
+    {
       "device": "iPhone18,3",
       "game": "Grand Theft Auto: Episodes from Liberty City",
       "titleId": "BLES00887",
@@ -14428,7 +14600,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 4663.395845,
+          "seconds": 4663.395845000001,
           "frameEquivalents": 134238.601208
         }
       }
@@ -14853,6 +15025,22 @@
       "device": "iPhone17,2",
       "game": "GTA San Andreas",
       "titleId": "BLES02219",
+      "mode": "interpreter",
+      "thermal": {
+        "fair": {
+          "seconds": 53.571698,
+          "frameEquivalents": 1956.930969
+        },
+        "serious": {
+          "seconds": 54.591277,
+          "frameEquivalents": 1609.534758
+        }
+      }
+    },
+    {
+      "device": "iPhone17,2",
+      "game": "GTA San Andreas",
+      "titleId": "BLES02219",
       "mode": "jit",
       "thermal": {
         "fair": {
@@ -14973,7 +15161,7 @@
         },
         "nominal": {
           "seconds": 858.626582,
-          "frameEquivalents": 28802.442698000003
+          "frameEquivalents": 28802.442698
         },
         "serious": {
           "seconds": 192.94736,
@@ -15208,7 +15396,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 2422.8410839999997,
+          "seconds": 2422.841084,
           "frameEquivalents": 71735.71355700001
         },
         "serious": {
@@ -15418,14 +15606,26 @@
       }
     },
     {
+      "device": "iPad16,5",
+      "game": "ICO™ & Shadow of the Colossus™ Classics HD (BCES-01097 EU)",
+      "titleId": "BCES01097",
+      "mode": "jit",
+      "thermal": {
+        "nominal": {
+          "seconds": 356.931366,
+          "frameEquivalents": 14047.789507
+        }
+      }
+    },
+    {
       "device": "iPhone15,3",
       "game": "ICO™ & Shadow of the Colossus™ Classics HD (BCES-01097 EU)",
       "titleId": "BCES01097",
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 19.241599,
-          "frameEquivalents": 1127.000147
+          "seconds": 259.241599,
+          "frameEquivalents": 2847.118886
         },
         "serious": {
           "seconds": 113.059815,
@@ -15494,6 +15694,18 @@
         "serious": {
           "seconds": 74.398759,
           "frameEquivalents": 2192.032268
+        }
+      }
+    },
+    {
+      "device": "iPad16,10",
+      "game": "inFamous",
+      "titleId": "BCAS20074",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 120.212272,
+          "frameEquivalents": 1984.004328
         }
       }
     },
@@ -15708,11 +15920,11 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 390.55562599999996,
-          "frameEquivalents": 10288.630131
+          "seconds": 390.555626,
+          "frameEquivalents": 10288.630130999998
         },
         "nominal": {
-          "seconds": 312.72684499999997,
+          "seconds": 312.726845,
           "frameEquivalents": 4804.518865
         },
         "serious": {
@@ -15985,7 +16197,7 @@
       "thermal": {
         "nominal": {
           "seconds": 435.755984,
-          "frameEquivalents": 25494.439682
+          "frameEquivalents": 25494.439682000004
         }
       }
     },
@@ -16204,7 +16416,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 2851.0865970000004,
+          "seconds": 2851.086597,
           "frameEquivalents": 128746.895931
         },
         "nominal": {
@@ -16361,7 +16573,7 @@
         },
         "serious": {
           "seconds": 962.5169820000001,
-          "frameEquivalents": 26295.133011
+          "frameEquivalents": 26295.133010999998
         }
       }
     },
@@ -16560,8 +16772,8 @@
           "frameEquivalents": 177609.30015300002
         },
         "nominal": {
-          "seconds": 7017.620386,
-          "frameEquivalents": 199951.80188300004
+          "seconds": 7017.6203860000005,
+          "frameEquivalents": 199951.801883
         },
         "serious": {
           "seconds": 20489.400436999997,
@@ -16948,7 +17160,7 @@
           "frameEquivalents": 6132.999303
         },
         "nominal": {
-          "seconds": 3732.213752,
+          "seconds": 3732.2137519999997,
           "frameEquivalents": 109820.08144400001
         }
       }
@@ -17026,6 +17238,26 @@
         "nominal": {
           "seconds": 856.718849,
           "frameEquivalents": 23885.78292
+        }
+      }
+    },
+    {
+      "device": "iPhone17,5",
+      "game": "LittleBigPlanet™",
+      "titleId": "BCUS98208",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 601.191835,
+          "frameEquivalents": 16180.991577
+        },
+        "nominal": {
+          "seconds": 29.389814,
+          "frameEquivalents": 878.000394
+        },
+        "serious": {
+          "seconds": 982.368781,
+          "frameEquivalents": 24799.990639
         }
       }
     },
@@ -17517,7 +17749,7 @@
         },
         "serious": {
           "seconds": 14559.035282999997,
-          "frameEquivalents": 830220.4093700001
+          "frameEquivalents": 830220.40937
         }
       }
     },
@@ -17768,16 +18000,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1706.805353,
-          "frameEquivalents": 52661.999776
+          "seconds": 1769.40132,
+          "frameEquivalents": 54561.998650999994
         },
         "nominal": {
           "seconds": 1413.71421,
           "frameEquivalents": 48521.998618
         },
         "serious": {
-          "seconds": 3101.073725,
-          "frameEquivalents": 101881.00054000001
+          "seconds": 3733.098899,
+          "frameEquivalents": 121112.24346700001
         }
       }
     },
@@ -17864,7 +18096,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 1741.516005,
+          "seconds": 1741.5160049999997,
           "frameEquivalents": 46759.046258
         },
         "serious": {
@@ -17894,6 +18126,18 @@
         "serious": {
           "seconds": 55.604957,
           "frameEquivalents": 3280.001
+        }
+      }
+    },
+    {
+      "device": "iPad14,4",
+      "game": "Metal Gear Online 2",
+      "titleId": "NPMG00010",
+      "mode": "jit",
+      "thermal": {
+        "nominal": {
+          "seconds": 4545.734352,
+          "frameEquivalents": 273031.289801
         }
       }
     },
@@ -17936,12 +18180,28 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 3413.133096,
+          "seconds": 3413.1330959999996,
           "frameEquivalents": 126878.69810800001
         },
         "serious": {
           "seconds": 12027.574712,
           "frameEquivalents": 474364.680325
+        }
+      }
+    },
+    {
+      "device": "iPad16,10",
+      "game": "METAL GEAR RISING: REVENGEANCE",
+      "titleId": "BLES01750",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 336.980597,
+          "frameEquivalents": 15323.495254
+        },
+        "nominal": {
+          "seconds": 80.899756,
+          "frameEquivalents": 2625.99938
         }
       }
     },
@@ -17981,7 +18241,7 @@
         },
         "nominal": {
           "seconds": 2046.51133,
-          "frameEquivalents": 120992.966389
+          "frameEquivalents": 120992.96638900001
         },
         "serious": {
           "seconds": 10146.139302,
@@ -18100,7 +18360,7 @@
           "frameEquivalents": 212676.56366800002
         },
         "nominal": {
-          "seconds": 25956.908917,
+          "seconds": 25956.908916999997,
           "frameEquivalents": 996549.160118
         }
       }
@@ -18448,12 +18708,12 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 204.18380100000002,
-          "frameEquivalents": 10877.872544000002
+          "seconds": 1131.368087,
+          "frameEquivalents": 65188.127387
         },
         "serious": {
-          "seconds": 1370.77092,
-          "frameEquivalents": 43932.443121
+          "seconds": 2537.004507,
+          "frameEquivalents": 102828.715819
         }
       }
     },
@@ -18512,8 +18772,8 @@
       "mode": "interpreter",
       "thermal": {
         "nominal": {
-          "seconds": 364.099313,
-          "frameEquivalents": 10376.99911
+          "seconds": 635.576644,
+          "frameEquivalents": 15966.519481000001
         }
       }
     },
@@ -18645,7 +18905,7 @@
       "thermal": {
         "nominal": {
           "seconds": 13712.978219,
-          "frameEquivalents": 290748.52782099997
+          "frameEquivalents": 290748.527821
         },
         "serious": {
           "seconds": 275.095558,
@@ -18672,7 +18932,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 1761.5089150000001,
+          "seconds": 1761.508915,
           "frameEquivalents": 125459.303722
         }
       }
@@ -19016,7 +19276,7 @@
       "mode": "interpreter",
       "thermal": {
         "fair": {
-          "seconds": 276.590382,
+          "seconds": 276.59038200000003,
           "frameEquivalents": 11927.551251
         },
         "nominal": {
@@ -19164,8 +19424,8 @@
       "mode": "interpreter",
       "thermal": {
         "fair": {
-          "seconds": 484.24865800000003,
-          "frameEquivalents": 22936.763575
+          "seconds": 484.248658,
+          "frameEquivalents": 22936.763574999997
         },
         "nominal": {
           "seconds": 90.418433,
@@ -19201,11 +19461,11 @@
       "thermal": {
         "fair": {
           "seconds": 1562.599365,
-          "frameEquivalents": 82314.02723800001
+          "frameEquivalents": 82314.027238
         },
         "nominal": {
           "seconds": 1706.889871,
-          "frameEquivalents": 93594.000211
+          "frameEquivalents": 93594.00021099999
         },
         "serious": {
           "seconds": 237.34849,
@@ -19328,7 +19588,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 457.54227599999996,
+          "seconds": 457.542276,
           "frameEquivalents": 21618.107597000002
         },
         "nominal": {
@@ -19524,12 +19784,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 377.10554099999996,
+          "seconds": 377.105541,
           "frameEquivalents": 20131.069817000003
         },
         "nominal": {
           "seconds": 541.187308,
-          "frameEquivalents": 26289.304291
+          "frameEquivalents": 26289.304290999997
         },
         "serious": {
           "seconds": 18.222793,
@@ -19541,15 +19801,35 @@
       "device": "iPhone17,2",
       "game": "Minecraft: PlayStation®3 Edition",
       "titleId": "BLES01976",
+      "mode": "interpreter",
+      "thermal": {
+        "fair": {
+          "seconds": 569.629086,
+          "frameEquivalents": 33919.938315
+        },
+        "nominal": {
+          "seconds": 58.592713,
+          "frameEquivalents": 3304.00475
+        },
+        "serious": {
+          "seconds": 206.28739,
+          "frameEquivalents": 12140.996596
+        }
+      }
+    },
+    {
+      "device": "iPhone17,2",
+      "game": "Minecraft: PlayStation®3 Edition",
+      "titleId": "BLES01976",
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 10.12494,
-          "frameEquivalents": 607.999494
+          "seconds": 25.276904000000002,
+          "frameEquivalents": 1495.007708
         },
         "nominal": {
-          "seconds": 109.173215,
-          "frameEquivalents": 4431.99991
+          "seconds": 146.544568,
+          "frameEquivalents": 6608.000951
         },
         "serious": {
           "seconds": 171.9689,
@@ -19709,7 +19989,7 @@
         },
         "nominal": {
           "seconds": 232.947475,
-          "frameEquivalents": 9380.090573
+          "frameEquivalents": 9380.090573000001
         },
         "serious": {
           "seconds": 120.47690899999999,
@@ -19748,7 +20028,7 @@
           "frameEquivalents": 279956.893154
         },
         "nominal": {
-          "seconds": 2543.4801099999995,
+          "seconds": 2543.48011,
           "frameEquivalents": 144833.271947
         },
         "serious": {
@@ -19781,7 +20061,7 @@
       "thermal": {
         "fair": {
           "seconds": 178.629234,
-          "frameEquivalents": 9658.702187
+          "frameEquivalents": 9658.702186999999
         },
         "nominal": {
           "seconds": 370.46210599999995,
@@ -20148,16 +20428,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 959.235437,
-          "frameEquivalents": 37998.797075
+          "seconds": 1120.179406,
+          "frameEquivalents": 41043.461275
         },
         "nominal": {
           "seconds": 1309.539178,
           "frameEquivalents": 63242.923709
         },
         "serious": {
-          "seconds": 1400.844636,
-          "frameEquivalents": 50755.147472
+          "seconds": 1649.684228,
+          "frameEquivalents": 59088.515676999996
         }
       }
     },
@@ -20456,8 +20736,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 2383.106993,
-          "frameEquivalents": 123677.992976
+          "seconds": 2383.1069930000003,
+          "frameEquivalents": 123677.99297600001
         },
         "serious": {
           "seconds": 1901.182531,
@@ -20722,6 +21002,26 @@
       }
     },
     {
+      "device": "iPhone17,2",
+      "game": "Mortal Kombat vs. DC Universe",
+      "titleId": "BLES00441",
+      "mode": "interpreter",
+      "thermal": {
+        "fair": {
+          "seconds": 429.376581,
+          "frameEquivalents": 20917.672327
+        },
+        "nominal": {
+          "seconds": 56.620266,
+          "frameEquivalents": 2880.358161
+        },
+        "serious": {
+          "seconds": 93.856039,
+          "frameEquivalents": 2192.034168
+        }
+      }
+    },
+    {
       "device": "iPhone18,2",
       "game": "Mortal Kombat vs. DC Universe",
       "titleId": "BLUS30246",
@@ -20893,11 +21193,11 @@
         },
         "nominal": {
           "seconds": 1415.227424,
-          "frameEquivalents": 44517.817299999995
+          "frameEquivalents": 44517.8173
         },
         "serious": {
           "seconds": 11618.758926,
-          "frameEquivalents": 349615.13705499994
+          "frameEquivalents": 349615.137055
         }
       }
     },
@@ -20928,12 +21228,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1456.022186,
-          "frameEquivalents": 57810.854699999996
+          "seconds": 1816.022186,
+          "frameEquivalents": 79410.898294
         },
         "nominal": {
-          "seconds": 4496.451918000001,
-          "frameEquivalents": 181760.763757
+          "seconds": 4973.633025000001,
+          "frameEquivalents": 210391.76432800002
         }
       }
     },
@@ -20952,7 +21252,7 @@
           "frameEquivalents": 10639.350927
         },
         "serious": {
-          "seconds": 756.959315,
+          "seconds": 756.9593150000001,
           "frameEquivalents": 22038.966168
         }
       }
@@ -20964,12 +21264,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 460.411725,
+          "seconds": 460.41172500000005,
           "frameEquivalents": 15658.831708999998
         },
         "nominal": {
           "seconds": 647.789531,
-          "frameEquivalents": 20653.985554000003
+          "frameEquivalents": 20653.985554
         },
         "serious": {
           "seconds": 3865.1755270000003,
@@ -21004,12 +21304,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1208.272455,
-          "frameEquivalents": 48663.998653
+          "seconds": 1446.788243,
+          "frameEquivalents": 62917.000691
         },
         "nominal": {
-          "seconds": 2789.370065,
-          "frameEquivalents": 114919.02352599999
+          "seconds": 3156.1005859999996,
+          "frameEquivalents": 136850.546193
         },
         "serious": {
           "seconds": 970.617748,
@@ -21213,10 +21513,10 @@
       "thermal": {
         "fair": {
           "seconds": 209.63537,
-          "frameEquivalents": 4822.404671
+          "frameEquivalents": 4822.404670999999
         },
         "nominal": {
-          "seconds": 823.1789660000001,
+          "seconds": 823.178966,
           "frameEquivalents": 15378.435888
         },
         "serious": {
@@ -21236,7 +21536,7 @@
           "frameEquivalents": 4562.000167
         },
         "nominal": {
-          "seconds": 52.912263,
+          "seconds": 52.912262999999996,
           "frameEquivalents": 1571.99924
         },
         "serious": {
@@ -21496,8 +21796,8 @@
           "frameEquivalents": 418754.053635
         },
         "nominal": {
-          "seconds": 1982.614982,
-          "frameEquivalents": 59945.003629
+          "seconds": 2627.6207449999997,
+          "frameEquivalents": 78807.141923
         },
         "serious": {
           "seconds": 10978.694546,
@@ -21773,7 +22073,7 @@
       "thermal": {
         "fair": {
           "seconds": 1007.734863,
-          "frameEquivalents": 30190.999713000005
+          "frameEquivalents": 30190.999713
         },
         "nominal": {
           "seconds": 701.693984,
@@ -21828,16 +22128,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 7416.614151999999,
-          "frameEquivalents": 206834.802164
+          "seconds": 7416.614152,
+          "frameEquivalents": 206834.80216399996
         },
         "nominal": {
           "seconds": 956.281066,
           "frameEquivalents": 27795.695472000003
         },
         "serious": {
-          "seconds": 6868.314622999999,
-          "frameEquivalents": 195851.381711
+          "seconds": 6868.314623,
+          "frameEquivalents": 195851.38171100002
         }
       }
     },
@@ -21864,7 +22164,7 @@
       "mode": "interpreter",
       "thermal": {
         "fair": {
-          "seconds": 699.312875,
+          "seconds": 699.3128750000001,
           "frameEquivalents": 24224.963132
         },
         "nominal": {
@@ -21896,7 +22196,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 840.5500109999999,
+          "seconds": 840.550011,
           "frameEquivalents": 25382.012621
         },
         "serious": {
@@ -21984,7 +22284,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 976.9795529999999,
+          "seconds": 976.979553,
           "frameEquivalents": 29045.985581
         },
         "nominal": {
@@ -22344,7 +22644,7 @@
           "frameEquivalents": 62313.311644999994
         },
         "serious": {
-          "seconds": 3805.815285,
+          "seconds": 3805.8152849999997,
           "frameEquivalents": 211065.292653
         }
       }
@@ -22392,8 +22692,8 @@
           "frameEquivalents": 36562.00282
         },
         "nominal": {
-          "seconds": 3093.1570859999997,
-          "frameEquivalents": 134237.350728
+          "seconds": 3368.157853,
+          "frameEquivalents": 146130.485472
         },
         "serious": {
           "seconds": 400.25382,
@@ -22432,8 +22732,8 @@
           "frameEquivalents": 134848.777923
         },
         "nominal": {
-          "seconds": 4847.0323929999995,
-          "frameEquivalents": 288369.99393
+          "seconds": 7263.678180999999,
+          "frameEquivalents": 430467.210941
         },
         "serious": {
           "seconds": 1341.548873,
@@ -22508,11 +22808,11 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 3709.929119,
+          "seconds": 3709.9291190000004,
           "frameEquivalents": 204477.809527
         },
         "serious": {
-          "seconds": 11447.889568,
+          "seconds": 11447.889567999999,
           "frameEquivalents": 617931.8066799999
         }
       }
@@ -22716,8 +23016,8 @@
           "frameEquivalents": 4459.149509
         },
         "nominal": {
-          "seconds": 2061.7031739999998,
-          "frameEquivalents": 83873.81992299999
+          "seconds": 2061.703174,
+          "frameEquivalents": 83873.819923
         }
       }
     },
@@ -22752,8 +23052,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 16853.004992,
-          "frameEquivalents": 988498.022695
+          "seconds": 16853.004992000002,
+          "frameEquivalents": 988498.0226949999
         }
       }
     },
@@ -22953,11 +23253,11 @@
       "thermal": {
         "fair": {
           "seconds": 794.193863,
-          "frameEquivalents": 24462.262074000002
+          "frameEquivalents": 24462.262074
         },
         "nominal": {
-          "seconds": 850.6142159999999,
-          "frameEquivalents": 25182.484469
+          "seconds": 850.614216,
+          "frameEquivalents": 25182.484469000003
         },
         "serious": {
           "seconds": 1350.895455,
@@ -23476,7 +23776,7 @@
           "frameEquivalents": 62503.698286000006
         },
         "nominal": {
-          "seconds": 2945.443003,
+          "seconds": 2945.4430030000003,
           "frameEquivalents": 51389.781535
         },
         "serious": {
@@ -23596,8 +23896,8 @@
           "frameEquivalents": 5621.996591
         },
         "nominal": {
-          "seconds": 265.775409,
-          "frameEquivalents": 7485.999927999999
+          "seconds": 311.258287,
+          "frameEquivalents": 8826.0001
         },
         "serious": {
           "seconds": 335.69361000000004,
@@ -23732,8 +24032,8 @@
           "frameEquivalents": 276594.32513
         },
         "nominal": {
-          "seconds": 38893.439152,
-          "frameEquivalents": 1129509.587062
+          "seconds": 38893.439152000006,
+          "frameEquivalents": 1129509.5870620003
         },
         "serious": {
           "seconds": 56568.979011,
@@ -24037,7 +24337,7 @@
         },
         "nominal": {
           "seconds": 320.591915,
-          "frameEquivalents": 17819.056816999997
+          "frameEquivalents": 17819.056817
         },
         "serious": {
           "seconds": 48.514547,
@@ -24052,12 +24352,12 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 232.032012,
+          "seconds": 232.03201199999998,
           "frameEquivalents": 7255.999717999999
         },
         "serious": {
           "seconds": 2585.770516,
-          "frameEquivalents": 77123.082248
+          "frameEquivalents": 77123.08224799999
         }
       }
     },
@@ -24332,7 +24632,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 4516.529976,
+          "seconds": 4516.529976000001,
           "frameEquivalents": 264652.447469
         }
       }
@@ -24444,8 +24744,8 @@
           "frameEquivalents": 1971.665814
         },
         "nominal": {
-          "seconds": 235.31529400000002,
-          "frameEquivalents": 12287.554610000001
+          "seconds": 235.315294,
+          "frameEquivalents": 12287.55461
         }
       }
     },
@@ -24504,7 +24804,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 2502.9839890000003,
+          "seconds": 2502.983989,
           "frameEquivalents": 136609.21547
         },
         "serious": {
@@ -24520,7 +24820,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 10451.546009,
+          "seconds": 10451.546009000002,
           "frameEquivalents": 575708.034273
         },
         "serious": {
@@ -24736,7 +25036,7 @@
           "frameEquivalents": 123338.232066
         },
         "nominal": {
-          "seconds": 1806.3872190000002,
+          "seconds": 1806.387219,
           "frameEquivalents": 95433.287733
         },
         "serious": {
@@ -24988,16 +25288,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 564.25983,
-          "frameEquivalents": 28266.010047
+          "seconds": 624.8114069999999,
+          "frameEquivalents": 31720.011037
         },
         "nominal": {
           "seconds": 236.693851,
           "frameEquivalents": 13204.518891
         },
         "serious": {
-          "seconds": 158.552491,
-          "frameEquivalents": 7929.993172
+          "seconds": 332.201478,
+          "frameEquivalents": 17322.994791
         }
       }
     },
@@ -25080,16 +25380,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 12029.857714,
+          "seconds": 12029.857714000002,
           "frameEquivalents": 635710.4396259999
         },
         "nominal": {
           "seconds": 7473.0284409999995,
-          "frameEquivalents": 365495.94822599995
+          "frameEquivalents": 365495.948226
         },
         "serious": {
           "seconds": 44108.785857,
-          "frameEquivalents": 1976206.0208210002
+          "frameEquivalents": 1976206.0208209998
         }
       }
     },
@@ -25908,7 +26208,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 20278.880815,
+          "seconds": 20278.880815000004,
           "frameEquivalents": 1192891.843227
         }
       }
@@ -25941,7 +26241,7 @@
       "thermal": {
         "fair": {
           "seconds": 1372.857896,
-          "frameEquivalents": 77433.17557600001
+          "frameEquivalents": 77433.175576
         },
         "nominal": {
           "seconds": 811.8508870000001,
@@ -25964,12 +26264,12 @@
           "frameEquivalents": 152132.932952
         },
         "nominal": {
-          "seconds": 6501.208049999999,
-          "frameEquivalents": 385802.828704
+          "seconds": 6501.20805,
+          "frameEquivalents": 385802.8287039999
         },
         "serious": {
-          "seconds": 13953.117860999999,
-          "frameEquivalents": 827912.922093
+          "seconds": 13953.117861,
+          "frameEquivalents": 827912.9220929999
         }
       }
     },
@@ -26152,8 +26452,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 25069.766893,
-          "frameEquivalents": 426431.11723599996
+          "seconds": 25069.766892999996,
+          "frameEquivalents": 426431.117236
         }
       }
     },
@@ -26178,6 +26478,18 @@
         "nominal": {
           "seconds": 588.464123,
           "frameEquivalents": 7394.251113
+        }
+      }
+    },
+    {
+      "device": "iPhone12,1",
+      "game": "Red Dead Redemption",
+      "titleId": "BLUS30418",
+      "mode": "interpreter",
+      "thermal": {
+        "serious": {
+          "seconds": 53.932702,
+          "frameEquivalents": 562.999687
         }
       }
     },
@@ -26280,8 +26592,8 @@
           "frameEquivalents": 832.103681
         },
         "nominal": {
-          "seconds": 876.3328029999999,
-          "frameEquivalents": 13536.450423
+          "seconds": 876.332803,
+          "frameEquivalents": 13536.450423000002
         }
       }
     },
@@ -26329,7 +26641,7 @@
       "thermal": {
         "nominal": {
           "seconds": 737.915842,
-          "frameEquivalents": 11657.474861
+          "frameEquivalents": 11657.474860999999
         }
       }
     },
@@ -26513,7 +26825,7 @@
       "thermal": {
         "nominal": {
           "seconds": 15596.484571,
-          "frameEquivalents": 461053.136331
+          "frameEquivalents": 461053.13633099996
         },
         "serious": {
           "seconds": 4887.601255,
@@ -26544,7 +26856,7 @@
           "frameEquivalents": 335105.188241
         },
         "nominal": {
-          "seconds": 15134.816154999999,
+          "seconds": 15134.816155,
           "frameEquivalents": 466312.949569
         }
       }
@@ -26596,11 +26908,11 @@
           "frameEquivalents": 169381.993877
         },
         "nominal": {
-          "seconds": 1912.824403,
-          "frameEquivalents": 56637.002029
+          "seconds": 1912.8244029999998,
+          "frameEquivalents": 56637.002028999996
         },
         "serious": {
-          "seconds": 23883.566265,
+          "seconds": 23883.566264999998,
           "frameEquivalents": 698547.741619
         }
       }
@@ -26616,12 +26928,12 @@
           "frameEquivalents": 8362.004332
         },
         "nominal": {
-          "seconds": 99.37698400000001,
+          "seconds": 99.376984,
           "frameEquivalents": 2220.999962
         },
         "serious": {
-          "seconds": 1149.7678680000001,
-          "frameEquivalents": 32207.936652
+          "seconds": 1149.767868,
+          "frameEquivalents": 32207.936651999997
         }
       }
     },
@@ -27210,6 +27522,22 @@
         "fair": {
           "seconds": 159.68295,
           "frameEquivalents": 2376.999954
+        }
+      }
+    },
+    {
+      "device": "iPad13,16",
+      "game": "RIDE",
+      "titleId": "BLES02133",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 1004.322622,
+          "frameEquivalents": 30020.002793
+        },
+        "nominal": {
+          "seconds": 153.452553,
+          "frameEquivalents": 3433.999424
         }
       }
     },
@@ -27926,6 +28254,34 @@
       }
     },
     {
+      "device": "iPhone15,4",
+      "game": "Skate 3",
+      "titleId": "BLUS30464",
+      "mode": "interpreter",
+      "thermal": {
+        "nominal": {
+          "seconds": 73.00568899999999,
+          "frameEquivalents": 1751.331545
+        }
+      }
+    },
+    {
+      "device": "iPhone15,4",
+      "game": "Skate 3",
+      "titleId": "BLUS30464",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 254.399976,
+          "frameEquivalents": 6425.186755
+        },
+        "nominal": {
+          "seconds": 920.8623680000001,
+          "frameEquivalents": 21944.698128
+        }
+      }
+    },
+    {
       "device": "iPhone17,3",
       "game": "Skate 3",
       "titleId": "BLUS30464",
@@ -27980,7 +28336,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1076.9152649999999,
+          "seconds": 1076.915265,
           "frameEquivalents": 34517.047591999995
         },
         "nominal": {
@@ -28057,7 +28413,7 @@
       "thermal": {
         "fair": {
           "seconds": 1395.968284,
-          "frameEquivalents": 66546.604592
+          "frameEquivalents": 66546.60459199999
         },
         "nominal": {
           "seconds": 36.696363,
@@ -28100,7 +28456,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 346.410724,
+          "seconds": 346.41072399999996,
           "frameEquivalents": 12177.371033
         },
         "nominal": {
@@ -28448,7 +28804,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 19952.298203000002,
+          "seconds": 19952.298203,
           "frameEquivalents": 412479.773876
         },
         "nominal": {
@@ -28644,16 +29000,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 101514.15478499999,
-          "frameEquivalents": 2201684.6050609997
+          "seconds": 101606.51102600001,
+          "frameEquivalents": 2203392.9556310005
         },
         "nominal": {
           "seconds": 98777.205139,
-          "frameEquivalents": 2173360.905155
+          "frameEquivalents": 2173360.9051550003
         },
         "serious": {
-          "seconds": 29510.213510999994,
-          "frameEquivalents": 599528.353344
+          "seconds": 29977.832254,
+          "frameEquivalents": 610099.350476
         }
       }
     },
@@ -28728,7 +29084,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 938.484349,
+          "seconds": 938.4843490000001,
           "frameEquivalents": 26202.907648
         },
         "nominal": {
@@ -29352,12 +29708,24 @@
           "frameEquivalents": 214573.514267
         },
         "nominal": {
-          "seconds": 3245.0135090000003,
+          "seconds": 3245.013509,
           "frameEquivalents": 174414.30918600003
         },
         "serious": {
           "seconds": 618.444515,
           "frameEquivalents": 34313.86879
+        }
+      }
+    },
+    {
+      "device": "iPhone18,2",
+      "game": "SOULCALIBUR IV",
+      "titleId": "BLES00296",
+      "mode": "jit",
+      "thermal": {
+        "nominal": {
+          "seconds": 655.480681,
+          "frameEquivalents": 38619.002455
         }
       }
     },
@@ -30188,7 +30556,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 501.882217,
+          "seconds": 501.88221699999997,
           "frameEquivalents": 29979.999519
         }
       }
@@ -30404,8 +30772,8 @@
           "frameEquivalents": 6594.77908
         },
         "nominal": {
-          "seconds": 256.215203,
-          "frameEquivalents": 8993.993414999999
+          "seconds": 256.21520300000003,
+          "frameEquivalents": 8993.993415
         },
         "serious": {
           "seconds": 85.071463,
@@ -30456,8 +30824,8 @@
           "frameEquivalents": 33377.998532
         },
         "nominal": {
-          "seconds": 326.08444599999996,
-          "frameEquivalents": 18899.001172
+          "seconds": 2343.258986,
+          "frameEquivalents": 139576.992959
         },
         "serious": {
           "seconds": 2393.991731,
@@ -30540,16 +30908,16 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 1469.2414749999998,
-          "frameEquivalents": 87937.999417
+          "seconds": 2571.145441,
+          "frameEquivalents": 153929.43061999997
         },
         "nominal": {
-          "seconds": 2519.6757230000003,
-          "frameEquivalents": 150228.009826
+          "seconds": 2897.4784959999997,
+          "frameEquivalents": 172833.01729
         },
         "serious": {
-          "seconds": 1678.666728,
-          "frameEquivalents": 98900.654175
+          "seconds": 2174.584837,
+          "frameEquivalents": 128544.91435700002
         }
       }
     },
@@ -30657,7 +31025,7 @@
       "thermal": {
         "nominal": {
           "seconds": 16023.938519,
-          "frameEquivalents": 828155.0048770001
+          "frameEquivalents": 828155.004877
         }
       }
     },
@@ -30705,7 +31073,7 @@
       "thermal": {
         "fair": {
           "seconds": 334.271589,
-          "frameEquivalents": 13118.633635
+          "frameEquivalents": 13118.633634999998
         },
         "nominal": {
           "seconds": 34.345763,
@@ -30744,8 +31112,8 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 126.858133,
-          "frameEquivalents": 7581.932007
+          "seconds": 126.85813300000001,
+          "frameEquivalents": 7581.932006999999
         },
         "nominal": {
           "seconds": 609.588287,
@@ -30969,7 +31337,7 @@
         },
         "nominal": {
           "seconds": 2564.1801189999996,
-          "frameEquivalents": 151610.009241
+          "frameEquivalents": 151610.00924100002
         }
       }
     },
@@ -31045,7 +31413,7 @@
         },
         "nominal": {
           "seconds": 2050.467581,
-          "frameEquivalents": 61113.993586000004
+          "frameEquivalents": 61113.993586
         },
         "serious": {
           "seconds": 2163.242188,
@@ -31176,8 +31544,8 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 986.5214249999999,
-          "frameEquivalents": 30883.276562000003
+          "seconds": 986.521425,
+          "frameEquivalents": 30883.276562
         },
         "nominal": {
           "seconds": 428.727926,
@@ -31196,15 +31564,15 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 7705.927354999999,
+          "seconds": 7705.927355,
           "frameEquivalents": 231774.003587
         },
         "nominal": {
-          "seconds": 6518.948861999999,
+          "seconds": 6518.948862,
           "frameEquivalents": 210390.87153
         },
         "serious": {
-          "seconds": 20505.156647000003,
+          "seconds": 20505.156647,
           "frameEquivalents": 615297.530546
         }
       }
@@ -31301,7 +31669,7 @@
       "thermal": {
         "nominal": {
           "seconds": 45321.879467,
-          "frameEquivalents": 1271486.93164
+          "frameEquivalents": 1271486.9316399998
         }
       }
     },
@@ -31480,7 +31848,7 @@
           "frameEquivalents": 18857.611598
         },
         "nominal": {
-          "seconds": 533.362458,
+          "seconds": 533.3624580000001,
           "frameEquivalents": 31573.662296
         }
       }
@@ -32502,6 +32870,18 @@
       }
     },
     {
+      "device": "iPhone14,5",
+      "game": "Tomb Raider",
+      "titleId": "BLES01780",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 49.868927,
+          "frameEquivalents": 741.957813
+        }
+      }
+    },
+    {
       "device": "iPhone14,8",
       "game": "Tomb Raider",
       "titleId": "BLES01834",
@@ -32542,6 +32922,26 @@
         "nominal": {
           "seconds": 566.257018,
           "frameEquivalents": 7636.436555
+        }
+      }
+    },
+    {
+      "device": "iPhone15,3",
+      "game": "Tomb Raider",
+      "titleId": "BLES01834",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 84.031772,
+          "frameEquivalents": 1819.070179
+        },
+        "nominal": {
+          "seconds": 47.503081,
+          "frameEquivalents": 673.957593
+        },
+        "serious": {
+          "seconds": 70.185841,
+          "frameEquivalents": 68.055886
         }
       }
     },
@@ -32904,8 +33304,8 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 10434.86821,
-          "frameEquivalents": 335688.33371299994
+          "seconds": 10434.868209999999,
+          "frameEquivalents": 335688.333713
         }
       }
     },
@@ -33392,7 +33792,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 4267.9826140000005,
+          "seconds": 4267.982614,
           "frameEquivalents": 219668.741039
         },
         "serious": {
@@ -33421,7 +33821,7 @@
       "thermal": {
         "fair": {
           "seconds": 207.605978,
-          "frameEquivalents": 11942.886871
+          "frameEquivalents": 11942.886870999999
         },
         "nominal": {
           "seconds": 20.371041,
@@ -33492,7 +33892,7 @@
           "frameEquivalents": 2940.709678
         },
         "nominal": {
-          "seconds": 184.72224,
+          "seconds": 184.72223999999997,
           "frameEquivalents": 2106.992565
         },
         "serious": {
@@ -33565,7 +33965,7 @@
         },
         "serious": {
           "seconds": 3267.2035029999997,
-          "frameEquivalents": 51963.580779
+          "frameEquivalents": 51963.580778999996
         }
       }
     },
@@ -33672,8 +34072,8 @@
           "frameEquivalents": 17221.6698
         },
         "nominal": {
-          "seconds": 29544.675232000005,
-          "frameEquivalents": 699270.1066119999
+          "seconds": 29544.675232,
+          "frameEquivalents": 699270.106612
         }
       }
     },
@@ -33838,6 +34238,18 @@
         "nominal": {
           "seconds": 168.07181500000002,
           "frameEquivalents": 9888.000302
+        }
+      }
+    },
+    {
+      "device": "iPhone15,3",
+      "game": "UNDER DEFEAT HD DELUXE EDITION",
+      "titleId": "BLES01752",
+      "mode": "jit",
+      "thermal": {
+        "nominal": {
+          "seconds": 227.778041,
+          "frameEquivalents": 13215.476368
         }
       }
     },
@@ -35016,7 +35428,7 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 772.260017,
+          "seconds": 772.2600170000001,
           "frameEquivalents": 19709.186848999998
         },
         "nominal": {
@@ -35322,6 +35734,22 @@
         "serious": {
           "seconds": 703.604647,
           "frameEquivalents": 34131.06809
+        }
+      }
+    },
+    {
+      "device": "iPad16,10",
+      "game": "ジョジョの奇妙な冒険　アイズオブヘブン",
+      "titleId": "BLJS10318",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 1266.296998,
+          "frameEquivalents": 41527.999229
+        },
+        "nominal": {
+          "seconds": 25.887973,
+          "frameEquivalents": 1029.999516
         }
       }
     },
@@ -35728,7 +36156,7 @@
           "frameEquivalents": 3344.004337
         },
         "nominal": {
-          "seconds": 385.33227200000005,
+          "seconds": 385.332272,
           "frameEquivalents": 21580.99651
         }
       }
@@ -35766,6 +36194,22 @@
         "serious": {
           "seconds": 4898.695385,
           "frameEquivalents": 50294.136362
+        }
+      }
+    },
+    {
+      "device": "iPhone15,2",
+      "game": "宮里三兄弟内蔵 SEGA GOLFCLUB",
+      "titleId": "BLJM60007",
+      "mode": "jit",
+      "thermal": {
+        "fair": {
+          "seconds": 103.13901,
+          "frameEquivalents": 4982.002695
+        },
+        "nominal": {
+          "seconds": 134.843626,
+          "frameEquivalents": 3826.987066
         }
       }
     },
@@ -35820,7 +36264,7 @@
       "mode": "jit",
       "thermal": {
         "nominal": {
-          "seconds": 894.582504,
+          "seconds": 894.5825039999999,
           "frameEquivalents": 46347.823737
         },
         "serious": {
@@ -35908,7 +36352,7 @@
           "frameEquivalents": 360764.03998999996
         },
         "nominal": {
-          "seconds": 13258.330215,
+          "seconds": 13258.330214999998,
           "frameEquivalents": 400496.054213
         },
         "serious": {
@@ -35952,16 +36396,28 @@
       "mode": "jit",
       "thermal": {
         "fair": {
-          "seconds": 35460.929149999996,
+          "seconds": 35460.92915,
           "frameEquivalents": 1798221.471678
         },
         "nominal": {
-          "seconds": 22501.904766000003,
+          "seconds": 22501.904765999996,
           "frameEquivalents": 1207385.049338
         },
         "serious": {
-          "seconds": 58069.512822,
+          "seconds": 58069.51282200001,
           "frameEquivalents": 2874963.4793839995
+        }
+      }
+    },
+    {
+      "device": "iPhone16,2",
+      "game": "美版-但丁的地獄[動作類]",
+      "titleId": "BLUS30405",
+      "mode": "jit",
+      "thermal": {
+        "nominal": {
+          "seconds": 925.223254,
+          "frameEquivalents": 49986.391762
         }
       }
     },
